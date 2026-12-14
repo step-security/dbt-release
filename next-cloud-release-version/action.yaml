@@ -16,4 +16,4 @@ outputs:
 
 runs:
   using: "docker"
-  image: "Dockerfile"
+  image: "docker://ghcr.io/step-security/dbt-release/next-cloud-release-version:v1.0.0@sha256:43898365cae133e6361f9f50b4a7b53debafe12413b799d733a6a7e7756c9242" #v 1.0.0
